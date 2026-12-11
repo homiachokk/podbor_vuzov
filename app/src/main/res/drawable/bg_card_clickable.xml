@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Карточка списка с эффектом нажатия, повторяющим скругление -->
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="@color/ripple">
+    <item android:id="@android:id/mask">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/white" />
+            <corners android:radius="@dimen/card_radius" />
+        </shape>
+    </item>
+    <item android:drawable="@drawable/bg_card" />
+</ripple>

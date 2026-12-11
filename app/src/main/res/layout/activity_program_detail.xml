@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- экран «Карточка направления» -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_screen"
+    android:orientation="vertical">
+
+    <include layout="@layout/view_back_button" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/screen_padding"
+            android:paddingTop="4dp"
+            android:paddingEnd="@dimen/screen_padding"
+            android:paddingBottom="16dp">
+
+            <TextView
+                android:id="@+id/tvName"
+                style="@style/Text.Podbor.PageTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content" />
+
+            <TextView
+                android:id="@+id/tvSubtitle"
+                style="@style/Text.Podbor.Secondary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp" />
+
+            <TextView
+                android:id="@+id/tvChance"
+                style="@style/Text.Podbor.Badge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" />
+
+            <!-- сетка 2×2 верхняя пара -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    style="@style/Cell.Podbor.Big"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1">
+
+                    <TextView
+                        style="@style/Text.Podbor.CellLabel"
+                        android:text="@string/detail_passing" />
+
+                    <TextView
+                        android:id="@+id/tvPassing"
+                        style="@style/Text.Podbor.CellValue" />
+                </LinearLayout>
+
+                <LinearLayout
+                    style="@style/Cell.Podbor.Big"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/gap"
+                    android:layout_weight="1">
+
+                    <TextView
+                        style="@style/Text.Podbor.CellLabel"
+                        android:text="@string/detail_user_score" />
+
+                    <TextView
+                        android:id="@+id/tvUserScore"
+                        style="@style/Text.Podbor.CellValue" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- сетка 2×2: нижняя пара -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/gap"
+                android:baselineAligned="false"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    style="@style/Cell.Podbor.Big"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1">
+
+                    <TextView
+                        style="@style/Text.Podbor.CellLabel"
+                        android:text="@string/detail_budget_places" />
+
+                    <TextView
+                        android:id="@+id/tvBudgetPlaces"
+                        style="@style/Text.Podbor.CellValue" />
+                </LinearLayout>
+
+                <LinearLayout
+                    style="@style/Cell.Podbor.Big"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="@dimen/gap"
+                    android:layout_weight="1">
+
+                    <TextView
+                        style="@style/Text.Podbor.CellLabel"
+                        android:text="@string/detail_cost" />
+
+                    <TextView
+                        android:id="@+id/tvCost"
+                        style="@style/Text.Podbor.CellValue"
+                        android:layout_width="match_parent"
+                        android:layout_height="34dp"
+                        app:autoSizeMaxTextSize="26sp"
+                        app:autoSizeMinTextSize="14sp"
+                        app:autoSizeTextType="uniform" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <View
+                style="@style/Divider.Podbor"
+                android:layout_marginTop="20dp" />
+
+            <!-- нижний блок -->
+            <LinearLayout style="@style/InfoRow">
+
+                <TextView
+                    style="@style/InfoLabel"
+                    android:text="@string/detail_deadline" />
+
+                <TextView
+                    android:id="@+id/tvDeadline"
+                    style="@style/InfoValue" />
+            </LinearLayout>
+
+            <View style="@style/Divider.Podbor" />
+
+            <LinearLayout style="@style/InfoRow">
+
+                <TextView
+                    style="@style/InfoLabel"
+                    android:text="@string/detail_exams" />
+
+                <TextView
+                    android:id="@+id/tvExams"
+                    style="@style/InfoValue" />
+            </LinearLayout>
+
+            <View style="@style/Divider.Podbor" />
+
+            <LinearLayout style="@style/InfoRow">
+
+                <TextView
+                    style="@style/InfoLabel"
+                    android:text="@string/detail_dorm" />
+
+                <TextView
+                    android:id="@+id/tvDorm"
+                    style="@style/InfoValue" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- кнопки внизу экрана -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/screen_padding"
+        android:paddingTop="8dp"
+        android:paddingEnd="@dimen/screen_padding"
+        android:paddingBottom="16dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnFavorite"
+            style="@style/Widget.Podbor.Button.Outlined"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:minHeight="@dimen/button_height"
+            android:text="@string/to_favorites" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCompare"
+            style="@style/Widget.Podbor.Button.Outlined"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/gap"
+            android:layout_weight="1"
+            android:minHeight="@dimen/button_height"
+            android:text="@string/compare" />
+    </LinearLayout>
+</LinearLayout>

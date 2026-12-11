@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Палитра снята с макетов: тёмная плоская тема, без теней и градиентов -->
+<resources>
+    <color name="bg_screen">#181818</color>
+    <color name="surface">#212121</color>
+    <color name="stroke">#3A3A3A</color>
+    <color name="divider">#333333</color>
+    <color name="button_fill">#262626</color>
+    <color name="button_border">#4A4A4A</color>
+
+    <color name="text_primary">#F2F2F2</color>
+    <color name="text_secondary">#9A9A9A</color>
+
+    <!-- Акцентный синий -->
+    <color name="accent">#4C8DFF</color>
+    <color name="ripple">#1FFFFFFF</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Шансы: зелёный / жёлтый / красный -->
+    <color name="chance_high">#4CC25C</color>
+    <color name="chance_high_bg">#1C2B1F</color>
+    <color name="chance_medium">#F5A623</color>
+    <color name="chance_medium_bg">#33291A</color>
+    <color name="chance_low">#F07A7A</color>
+    <color name="chance_low_bg">#3D2222</color>
+
+    <color name="heart">#F28B8B</color>
+    <color name="badge_outline">#5A5A5A</color>
+    <color name="badge_outline_text">#C8C8C8</color>
+</resources>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Подбор вузов</string>
+
+    <!-- Главный экран -->
+    <string name="main_title">Подбор вузов</string>
+    <string name="search_hint">Направление, вуз или город</string>
+    <string name="chip_city">Город</string>
+    <string name="chip_city_selected">Город: %1$s</string>
+    <string name="chip_budget">Бюджет</string>
+    <string name="chip_format">Формат</string>
+    <string name="chip_format_selected">Формат: %1$s</string>
+    <string name="scores_title">Мои баллы ЕГЭ</string>
+    <string name="subject_math">Математика</string>
+    <string name="subject_russian">Русский</string>
+    <string name="subject_informatics">Информатика</string>
+    <string name="score_hint">—</string>
+    <string name="find_programs">Найти программы</string>
+    <string name="scores_total">Сумма: %1$d</string>
+    <string name="legend_title">Как считаем шансы</string>
+    <string name="legend_high">Высокий — сумма баллов выше проходного</string>
+    <string name="legend_medium">Средний — равна проходному или ниже меньше чем на 10</string>
+    <string name="legend_low">Низкий — ниже проходного на 10 баллов и больше</string>
+    <string name="error_fill_scores">Введите баллы по всем трём предметам (от 0 до 100)</string>
+    <string name="dialog_city_title">Город</string>
+    <string name="dialog_format_title">Формат обучения</string>
+    <string name="all_cities">Все города</string>
+    <string name="all_formats">Любой</string>
+    <string name="profile">Профиль</string>
+    <string name="menu_favorites">Избранное</string>
+    <string name="menu_compare">Сравнение</string>
+
+    <!-- Форматы обучения -->
+    <string name="form_full_time">Очно</string>
+    <string name="form_part_time">Заочно</string>
+    <string name="form_full_time_lower">очно</string>
+    <string name="form_part_time_lower">заочно</string>
+    <string name="form_full_time_long">очная форма</string>
+    <string name="form_part_time_long">заочная форма</string>
+
+    <!-- Результаты -->
+    <string name="found_count">Найдено: %1$d</string>
+    <string name="sort_by_chance">Сортировка: шансы</string>
+    <string name="show_more">Показать ещё</string>
+    <string name="no_results">По вашим баллам программ не найдено</string>
+    <string name="chance_high">Высокий шанс</string>
+    <string name="chance_medium">Средний шанс</string>
+    <string name="chance_low">Низкий шанс</string>
+    <string name="chance_high_short">Высокий</string>
+    <string name="chance_medium_short">Средний</string>
+    <string name="chance_low_short">Низкий</string>
+    <string name="meta_passing">Проходной: %1$d</string>
+    <string name="meta_budget">Бюджет</string>
+    <string name="meta_paid">Платно: %1$s ₽/год</string>
+    <string name="meta_separator">"   "</string>
+    <string name="university_city">%1$s, %2$s</string>
+
+    <!-- Карточка направления -->
+    <string name="back">Назад</string>
+    <string name="detail_subtitle">%1$s, %2$s · %3$s</string>
+    <string name="detail_passing">Проходной 2025</string>
+    <string name="detail_user_score">Ваш балл</string>
+    <string name="detail_budget_places">Мест на бюджет</string>
+    <string name="detail_cost">Стоимость в год</string>
+    <string name="detail_deadline">Срок подачи документов</string>
+    <string name="detail_exams">Экзамены</string>
+    <string name="detail_dorm">Общежитие</string>
+    <string name="deadline_until">до %1$s</string>
+    <string name="dorm_yes">Есть</string>
+    <string name="dorm_no">Нет</string>
+    <string name="cost_rub">%1$s ₽</string>
+    <string name="cost_budget">Бюджет</string>
+    <string name="no_value">—</string>
+    <string name="to_favorites">В избранное</string>
+    <string name="in_favorites">В избранном</string>
+    <string name="compare">Сравнить</string>
+    <string name="added_to_favorites">Добавлено в избранное</string>
+    <string name="removed_from_favorites">Удалено из избранного</string>
+    <string name="compare_full">В сравнении уже 3 направления</string>
+    <string name="open">Открыть</string>
+    <string name="undo">Отменить</string>
+
+    <!-- Сравнение -->
+    <string name="compare_title">Сравнение</string>
+    <string name="compare_counter">%1$d из %2$d</string>
+    <string name="compare_passing">Проходной</string>
+    <string name="compare_cost">Стоимость в год</string>
+    <string name="compare_dorm">Общежитие</string>
+    <string name="compare_distance">Расстояние до дома</string>
+    <string name="compare_chance">Шанс поступления</string>
+    <string name="distance_km">%1$d км</string>
+    <string name="add_to_compare">Добавить вуз для сравнения</string>
+    <string name="compare_empty">Пока нечего сравнивать. Откройте карточку направления и нажмите «Сравнить».</string>
+    <string name="compare_add_hint">Откройте карточку направления и нажмите «Сравнить»</string>
+    <string name="compare_remove">Убрать из сравнения</string>
+    <string name="compare_tap_hint">Нажмите на название вуза, чтобы убрать его из сравнения</string>
+    <string name="compare_full_hint">Уже 3 из 3. Уберите одно направление — нажмите на название вуза</string>
+    <string name="cancel">Отмена</string>
+
+    <!-- Избранное -->
+    <string name="favorites_title">Избранное</string>
+    <string name="favorites_empty">В избранном пока ничего нет</string>
+    <string name="submit_until">Подача до %1$s</string>
+    <string name="status_not_started">Не начато</string>
+    <string name="status_ready">Документы готовы</string>
+    <string name="status_expired">Срок истёк</string>
+    <string name="status_last_day">Последний день</string>
+    <string name="dialog_status_title">Статус документов</string>
+    <string name="remove_from_favorites">Убрать из избранного</string>
+
+    <string-array name="months_genitive">
+        <item>января</item>
+        <item>февраля</item>
+        <item>марта</item>
+        <item>апреля</item>
+        <item>мая</item>
+        <item>июня</item>
+        <item>июля</item>
+        <item>августа</item>
+        <item>сентября</item>
+        <item>октября</item>
+        <item>ноября</item>
+        <item>декабря</item>
+    </string-array>
+
+    <plurals name="programs_count">
+        <item quantity="one">%d направление</item>
+        <item quantity="few">%d направления</item>
+        <item quantity="many">%d направлений</item>
+        <item quantity="other">%d направления</item>
+    </plurals>
+
+    <plurals name="days_left">
+        <item quantity="one">Осталось %d день</item>
+        <item quantity="few">Осталось %d дня</item>
+        <item quantity="many">Осталось %d дней</item>
+        <item quantity="other">Осталось %d дня</item>
+    </plurals>
+
+    <plurals name="years">
+        <item quantity="one">%d год</item>
+        <item quantity="few">%d года</item>
+        <item quantity="many">%d лет</item>
+        <item quantity="other">%d года</item>
+    </plurals>
+</resources>

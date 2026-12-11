@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Планшеты и большие экраны (ширина от 600dp): шире поля и крупнее текст -->
+<resources>
+    <dimen name="screen_padding">48dp</dimen>
+    <dimen name="gap">16dp</dimen>
+    <dimen name="button_height">62dp</dimen>
+
+    <dimen name="text_card_title">20sp</dimen>
+    <dimen name="text_body">18sp</dimen>
+    <dimen name="text_label">17sp</dimen>
+    <dimen name="text_badge">15sp</dimen>
+</resources>

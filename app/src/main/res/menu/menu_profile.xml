@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_favorites"
+        android:title="@string/menu_favorites" />
+    <item
+        android:id="@+id/action_compare"
+        android:title="@string/menu_compare" />
+</menu>

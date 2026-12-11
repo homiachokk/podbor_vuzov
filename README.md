@@ -21,14 +21,14 @@ PodborVuzov/
         │   │   ├── CompareActivity.java        экран 4 «Сравнение»
         │   │   └── FavoritesActivity.java      экран 5 «Избранное»
         │   ├── data/
-        │   │   ├── DBHelper.java               SQLiteOpenHelper, схема из 4 таблиц
-        │   │   ├── TestDataSeeder.java         тестовые данные: 5 вузов, 15 направлений
-        │   │   ├── ProgramRepository.java      все запросы к базе (в фоновом потоке)
-        │   │   ├── Program.java                модель направления (Parcelable)
-        │   │   └── SearchQuery.java            параметры поиска (Parcelable)
+        │   │   ├── DBHelper.java               
+        │   │   ├── TestDataSeeder.java         
+        │   │   ├── ProgramRepository.java      
+        │   │   ├── Program.java                
+        │   │   └── SearchQuery.java            
         │   ├── adapter/
         │   │   ├── ProgramAdapter.java         карточки результатов + ViewHolder
-        │   │   ├── LoadMoreAdapter.java        подвал «Показать ещё» (через ConcatAdapter)
+        │   │   ├── LoadMoreAdapter.java        подвал «Показать ещё» 
         │   │   └── FavoriteAdapter.java        карточки избранного + ViewHolder
         │   └── utils/
         │       ├── AppExecutors.java           ExecutorService для БД + Handler главного потока
